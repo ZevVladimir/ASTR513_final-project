@@ -40,7 +40,7 @@ def savefig(fig, name):
 # ---------------- Hand-written fixed-step RK4 ----------------
 def rk4(f, t_span, y0, n_steps):
     """Classical 4th-order Runge-Kutta with n_steps equal steps.
-    f(t, y) must return a numpy array with the same shape as y."""
+    f(t, y)."""
     t0, t1 = t_span
     dt = (t1 - t0) / n_steps
     t = np.linspace(t0, t1, n_steps + 1)
